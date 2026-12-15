@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta name="theme-color" content="#fffaf0">
+  <title>냥이 등교 습관 매니저 · 교사 관리</title>
+  <link rel="icon" href="../cat.png">
+  <link rel="stylesheet" href="../app.css?v=21">
+  <script src="../cats.js?v=21" defer></script>
+  <script src="../core.js?v=21" defer></script>
+  <script src="../app.js?v=21" defer></script>
+</head>
+<body data-role="manager">
+  <div id="layout">
+    <header>
+      <div class="identity"><img width="55" height="46" src="../cat.png" alt=""><div><div id="kicker">특수교사용 · 기록 관리</div><h1>냥이 등교 습관 매니저</h1></div></div>
+      <div id="tools"></div>
+    </header>
+    <div id="notice" role="status" hidden></div>
+    <main id="main" aria-label="등교 기록"><p class="loading">등교 기록을 준비하고 있어요.</p></main>
+    <noscript>브라우저에서 자바스크립트를 켜고 다시 열어 주세요.</noscript>
+    <footer id="foot"></footer>
+  </div>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
